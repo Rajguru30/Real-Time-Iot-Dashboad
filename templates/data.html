@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IoT Data Records</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>IoT Data Records</h1>
+    
+    <table>
+      <thead>
+        <tr>
+          <th>Timestamp</th>
+          <th>Temperature (°C)</th>
+          <th>Humidity (%)</th>
+          <th>Voltage (V)</th>
+          <th>Current (A)</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for record in data %}
+        <tr>
+          <td>{{ record.timestamp }}</td>
+          <td>{{ record.temperature }}</td>
+          <td>{{ record.humidity }}</td>
+          <td>{{ record.voltage }}</td>
+          <td>{{ record.current }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+
+    <br>
+    <a href="{{ url_for('index') }}" class="btn">Back to Dashboard</a>
+  </div>
+</body>
+</html>

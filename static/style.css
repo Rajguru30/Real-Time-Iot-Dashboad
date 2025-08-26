@@ -1,0 +1,29 @@
+/* Global */
+body { font-family: 'Roboto', 'Segoe UI', Tahoma, sans-serif; background:#f4f6f9; color:#2c3e50; }
+.container { max-width: 1200px; }
+
+/* Cards & charts */
+.chart-card { background:#fff; border-radius:16px; padding:16px; box-shadow:0 6px 14px rgba(0,0,0,0.08); }
+.chart-card:hover { transform: translateY(-2px); transition: transform .2s ease; }
+canvas { width:100% !important; height:300px !important; }
+
+/* Live values */
+.live-values .card { border:0; }
+.live-values #tempValue,
+.live-values #humValue,
+.live-values #voltValue,
+.live-values #currValue { font-size:22px; font-weight:700; color:#2980b9; }
+
+/* Buttons etc */
+.btn-primary { background:#2980b9; border-color:#2980b9; }
+.btn-primary:hover { background:#1f6e9f; }
+
+/* Table basics (if you add tables later) */
+table { width:100%; border-collapse: collapse; }
+th, td { border:1px solid #eaeaea; padding:8px 10px; text-align:center; }
+thead { background:#2980b9; color:#fff; }
+
+/* Mobile */
+@media (max-width: 768px){
+  canvas { height:240px !important; }
+}
